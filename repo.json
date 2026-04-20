@@ -1,0 +1,8 @@
+{
+  "name": "Hitmaal Provider",
+  "description": "Hitmaal - Free Premium Porn Videos",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/senkuboy0-cyber/HitmaalProvider/builds/plugins.json"
+  ]
+}
