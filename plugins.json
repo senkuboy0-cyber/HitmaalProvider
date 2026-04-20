@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/senkuboy0-cyber/HitmaalProvider/builds/HitmaalProvider.cs3",
+    "internalName": "HitmaalProvider",
+    "tvTypes": ["Movie", "TvSeries", "Others"],
+    "language": "hi",
+    "name": "Hitmaal",
+    "authors": ["senkuboy0-cyber"],
+    "version": 1,
+    "description": "Hitmaal - Free Hot Web Series",
+    "repositoryUrl": "https://github.com/senkuboy0-cyber/HitmaalProvider",
+    "status": 1
+  }
+]
